@@ -1,3 +1,11 @@
+## Board Lattice Coordinates
+Nodes/spaces labels are (i,j), with the following conventions:
+* Top-left node is (0,0); an EXIT node.
+* The (0,1) direction is straight down.
+* The (1,0) direction is down-right; (0,0), (1,0), (2,0), ..., (11,0) are on a straight line.
+* Bottom-left = (0,7), Top-right = (12,-6), Bottom-right = (12,1)
+* This makes the vector maths much easier; trust @PigSupreme on this.
+
 ## Board space types/tags: FLOOR, EXIT, PASSAGE, WALL [these are graph nodes]
 - FLOOR: Ordinary space; walkable by CHARACTER tokens
 - EXIT: For GATE tokens; masked Princess wins by ending on an EXIT with an open GATE
